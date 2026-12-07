@@ -1,0 +1,7 @@
+[
+  {"id": "AG-01", "name": "Muster Logistik GmbH", "branche": "Logistik", "plz": "04158", "bedarf_berufe": ["Fachkraft Lagerlogistik", "Finanzbuchhalter/in"], "kooperation": ["Probearbeit", "Teilqualifizierung", "Einstellung"], "quelle": "IHK-Netzwerk"},
+  {"id": "AG-02", "name": "Stadtwerke Beispiel", "branche": "Energie", "plz": "04103", "bedarf_berufe": ["Kaufmann/-frau Büromanagement"], "kooperation": ["Praktikum", "Einstellung"], "quelle": "Wirtschaftsförderung"},
+  {"id": "AG-03", "name": "Autowerk Probe", "branche": "Automobil", "plz": "04158", "bedarf_berufe": ["Mechatroniker/in"], "kooperation": ["Probearbeit", "Einstellung"], "quelle": "Jobmesse"},
+  {"id": "AG-04", "name": "Haustechnik Beispiel", "branche": "Handwerk", "plz": "04129", "bedarf_berufe": ["Elektroniker/in Gebäudetechnik"], "kooperation": ["Probearbeit", "Einstellung"], "quelle": "HWK"},
+  {"id": "AG-05", "name": "Kommunal-IT Sachsen", "branche": "Öffentlicher Dienst", "plz": "04105", "bedarf_berufe": ["IT-Systemadministrator/in"], "kooperation": ["Praktikum", "Einstellung"], "quelle": "Empfehlung"}
+]

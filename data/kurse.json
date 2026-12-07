@@ -1,0 +1,12 @@
+[
+  {"id": "K-01", "titel": "DATEV Finanzbuchhaltung Praxis", "traeger": "Bildungsträger A", "vermittelt": [{"name": "DATEV", "niveau": 3}], "dauer_wochen": 8, "kosten_eur": 3200, "abschluss": "DATEV-Zertifikat"},
+  {"id": "K-02", "titel": "Teilqualifizierung Fachlagerist (TQ 1-2)", "traeger": "Bildungsträger B", "vermittelt": [{"name": "Lagerverwaltungssystem", "niveau": 2}, {"name": "Kommissionierung", "niveau": 2}], "dauer_wochen": 16, "kosten_eur": 5800, "abschluss": "IHK-Kompetenzfeststellung"},
+  {"id": "K-03", "titel": "Staplerschein", "traeger": "Bildungsträger B", "vermittelt": [{"name": "Gabelstapler", "niveau": 2}], "dauer_wochen": 1, "kosten_eur": 350},
+  {"id": "K-04", "titel": "Hydraulik & Pneumatik", "traeger": "Bildungsträger C", "vermittelt": [{"name": "Hydraulik/Pneumatik", "niveau": 2}], "dauer_wochen": 4, "kosten_eur": 1900},
+  {"id": "K-05", "titel": "SPS Siemens TIA Portal Aufbau", "traeger": "Bildungsträger C", "vermittelt": [{"name": "SPS-Programmierung", "niveau": 3}], "dauer_wochen": 6, "kosten_eur": 3400},
+  {"id": "K-06", "titel": "KNX Grundkurs", "traeger": "Bildungsträger C", "vermittelt": [{"name": "KNX", "niveau": 2}], "dauer_wochen": 1, "kosten_eur": 1200, "abschluss": "KNX Partner"},
+  {"id": "K-07", "titel": "Windows Server & Netzwerk (MCSA-Niveau)", "traeger": "Bildungsträger D", "vermittelt": [{"name": "Windows Server", "niveau": 3}, {"name": "Netzwerk", "niveau": 3}, {"name": "Microsoft 365", "niveau": 2}], "dauer_wochen": 12, "kosten_eur": 7200},
+  {"id": "K-08", "titel": "Linux Administration (LPIC-1)", "traeger": "Bildungsträger D", "vermittelt": [{"name": "Linux", "niveau": 3}], "dauer_wochen": 8, "kosten_eur": 4800, "abschluss": "LPIC-1"},
+  {"id": "K-09", "titel": "IT-Sicherheit Grundlagen (BSI IT-Grundschutz)", "traeger": "Bildungsträger D", "vermittelt": [{"name": "IT-Sicherheit", "niveau": 2}], "dauer_wochen": 4, "kosten_eur": 2400},
+  {"id": "K-10", "titel": "Berufsbezogenes Deutsch B2 (DeuFöV)", "traeger": "Bildungsträger E", "vermittelt": [{"name": "Deutsch B2", "niveau": 2}], "dauer_wochen": 20, "kosten_eur": 0}
+]

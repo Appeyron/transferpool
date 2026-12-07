@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.env
+# Niemals echte Teilnehmerdaten committen
+data/echt/
+*.sqlite
+*.db
